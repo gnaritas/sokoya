@@ -1,0 +1,13 @@
+{
+  "name": "sokoya-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SOKOYA \u2014 modern Japanese izakaya, East Liberty Pittsburgh PA. Template v2 T1 (2026-11-21, t_5eef3a57).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
