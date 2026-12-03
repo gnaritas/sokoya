@@ -1,0 +1,55 @@
+{
+ "slug": "sokoya",
+ "biz": "SOKOYA",
+ "matched_name": "SOKOYA",
+ "matched_addr": "",
+ "fid": "0x8834f3996b2f52c7:0x1dd94c61d17c00e1",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:26:51-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 205061,
+   "w": 900,
+   "h": 675,
+   "sha256": "54b24ce7774425db"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 109558,
+   "w": 900,
+   "h": 675,
+   "sha256": "e22d4135f1e05959"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 142638,
+   "w": 900,
+   "h": 675,
+   "sha256": "227a7155e75a6ea8"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 87784,
+   "w": 900,
+   "h": 675,
+   "sha256": "ed7bb397cf9accf9"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 240862,
+   "w": 900,
+   "h": 675,
+   "sha256": "b83aa0be24be7c63"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 199159,
+   "w": 900,
+   "h": 675,
+   "sha256": "9ec9fae58fafe865"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
